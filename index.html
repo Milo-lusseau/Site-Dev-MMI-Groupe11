@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos du projet — Le Cercle</title>
+  <meta name="description" content="Présentation du projet Le Cercle, liens du rendu, compétences du groupe, rôles et suivi des tâches.">
+  <link rel="stylesheet" href="css/a-propos.css">
+</head>
+<body>
+
+  <div class="conteneur">
+
+    <header class="entete">
+      <h1>À propos du projet</h1>
+      <p class="introduction">
+        <strong>Le Cercle</strong> est un site d'initiation au basketball réalisé par Milo Lusseau, Kenzo Legeay et Lino Mazzotti (groupe 11, TD2 / TP3, IUT de Tarbes).
+      </p>
+    </header>
+
+    <main>
+
+      <section aria-labelledby="titre-liens">
+        <h2 id="titre-liens">Liens du rendu</h2>
+        <nav aria-label="Liens vers le site et les livrables">
+          <ul class="liste-liens">
+            <li>
+              <a href="le-cercle/">
+                <span class="lien-nom">Site Le Cercle (en construction)</span>
+                <span class="lien-description">Page d'attente en HTML seul, avant l'intégration des cinq pages.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/Milo-lusseau/Site-Dev-MMI-Groupe11">
+                <span class="lien-nom">Dépôt GitHub</span>
+                <span class="lien-description">Code source du site, de cette page et des livrables.</span>
+              </a>
+            </li>
+            <li>
+              <a href="livrables/Groupe11-Livrable2-Contenus.pdf">
+                <span class="lien-nom">Livrable 2 : Contenus du site (PDF)</span>
+                <span class="lien-description">Arborescence, menus, textes rédigés, médias et sources.</span>
+              </a>
+            </li>
+            <li>
+              <a href="le-cercle/docs/le-cercle-regles-en-une-page.pdf">
+                <span class="lien-nom">Fiche des règles en une page (PDF)</span>
+                <span class="lien-description">Document téléchargeable prévu dans la page Le jeu.</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <section aria-labelledby="titre-groupe">
+        <h2 id="titre-groupe">Le groupe et le niveau en code</h2>
+        <div class="tableau-defilement">
+          <table>
+            <caption>Membres du groupe 11 (TD2 / TP3)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Membre</th>
+                <th scope="col">Bac d'origine</th>
+                <th scope="col">HTML</th>
+                <th scope="col">CSS</th>
+                <th scope="col">Autres langages</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Milo Lusseau</th>
+                <td>STI2D, spécialité SIN</td>
+                <td>À l'aise</td>
+                <td>À l'aise</td>
+                <td>JavaScript, PHP, SQL, C#</td>
+              </tr>
+              <tr>
+                <th scope="row">Kenzo Legeay</th>
+                <td>Général, SVT et NSI</td>
+                <td>Intermédiaire</td>
+                <td>Intermédiaire</td>
+                <td>JavaScript (débutant)</td>
+              </tr>
+              <tr>
+                <th scope="row">Lino Mazzotti</th>
+                <td>Général, Maths et SES</td>
+                <td>Intermédiaire</td>
+                <td>Intermédiaire</td>
+                <td>JavaScript (débutant)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="remarque">Les adresses e-mail universitaires figurent dans le mail envoyé à l'enseignant ; elles ne sont pas affichées publiquement sur cette page.</p>
+
+        <h3>Forces et points à améliorer en code</h3>
+        <div class="tableau-defilement">
+          <table>
+            <caption>Bilan individuel pour répartir le travail efficacement</caption>
+            <thead>
+              <tr>
+                <th scope="col">Membre</th>
+                <th scope="col">Forces en code</th>
+                <th scope="col">Points à améliorer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Milo</th>
+                <td>Structuration HTML sémantique, mise en page responsive (Flexbox, Grid), utilisation de Git/GitHub et correction de bugs.</td>
+                <td>Tendance à compliquer le CSS avec trop d'effets au lieu de rester sur des règles simples ; doit bien commenter le code partagé.</td>
+              </tr>
+              <tr>
+                <th scope="row">Kenzo</th>
+                <td>Bonne maîtrise des balises HTML de base, rigueur sur la cohérence des contenus, des liens et le respect des consignes.</td>
+                <td>Positionnement CSS avancé (grilles à plusieurs colonnes, adaptation mobile) et résolution des conflits Git.</td>
+              </tr>
+              <tr>
+                <th scope="row">Lino</th>
+                <td>Organisation logique des sections, tableaux et listes en HTML, méthode claire pour tester l'affichage sur plusieurs écrans.</td>
+                <td>Media queries, sélecteurs CSS avancés et mise en forme des formulaires.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="titre-projet">
+        <h2 id="titre-projet">Le projet</h2>
+        <dl class="fiche-projet">
+          <div>
+            <dt>Thème</dt>
+            <dd>Le basketball, expliqué simplement à quelqu'un qui n'y a jamais joué.</dd>
+          </div>
+          <div>
+            <dt>Public visé</dt>
+            <dd>Débutants de 12 à 25 ans qui veulent suivre un match ou essayer en club, ainsi que leurs parents.</dd>
+          </div>
+          <div>
+            <dt>Contenu prévu</dt>
+            <dd>Règles essentielles et lexique, tableau FIBA / NBA, équipement de départ, tir en six étapes avec vidéo, cinq postes, histoire et cinq figures du jeu, fiche PDF à imprimer et formulaire de contact.</dd>
+          </div>
+          <div>
+            <dt>Objectif</dt>
+            <dd>Comprendre les grandes lignes d'un match et savoir comment trouver un club près de chez soi.</dd>
+          </div>
+          <div>
+            <dt>Cinq pages</dt>
+            <dd>Accueil, Le jeu, Bien débuter, Histoire et légendes, Contact.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="titre-roles">
+        <h2 id="titre-roles">Répartition des rôles</h2>
+        <p>Tout le monde écrit du HTML et du CSS. Les rôles s'appuient sur les points forts de chacun tout en permettant à Kenzo et Lino de pratiquer le CSS sur des bases claires.</p>
+        <div class="tableau-defilement">
+          <table>
+            <caption>Responsabilités au sein du groupe</caption>
+            <thead>
+              <tr>
+                <th scope="col">Rôle</th>
+                <th scope="col">Responsable</th>
+                <th scope="col">Missions concrètes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Product Owner</th>
+                <td>Kenzo</td>
+                <td>Relit les textes pour qu'ils restent accessibles à un débutant, vérifie chaque consigne du cours et choisit les photos.</td>
+              </tr>
+              <tr>
+                <th scope="row">Scrum Master</th>
+                <td>Lino</td>
+                <td>Met à jour le tableau de suivi, répartit les pages HTML à intégrer et vérifie l'avancement entre deux séances.</td>
+              </tr>
+              <tr>
+                <th scope="row">Tech Lead</th>
+                <td>Milo</td>
+                <td>Prépare une feuille <code>style.css</code> simple et commentée, fixe les règles de nommage (minuscules, sans accents), vérifie le validateur W3C et gère le dépôt GitHub.</td>
+              </tr>
+              <tr>
+                <th scope="row">Testeurs</th>
+                <td>Kenzo et Lino</td>
+                <td>Testent chaque page sur téléphone et ordinateur (navigation, lisibilité, images, vidéo, téléchargement PDF et formulaire).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="titre-suivi">
+        <h2 id="titre-suivi">Suivi des tâches</h2>
+        <p>Mise à jour du 16 décembre 2026.</p>
+        <div class="tableau-defilement">
+          <table>
+            <caption>Avancement du projet</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tâche</th>
+                <th scope="col">Qui réalise la tâche</th>
+                <th scope="col">État</th>
+                <th scope="col">Temps passé</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Choisir le thème et présenter le groupe</th>
+                <td>Milo, Kenzo, Lino</td>
+                <td class="etat-fait">Terminé</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Rédiger la page À propos</th>
+                <td>Milo</td>
+                <td class="etat-fait">Terminé</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Définir l'arborescence, les menus et les liens</th>
+                <td>Milo</td>
+                <td class="etat-fait">Terminé</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Réaliser la maquette (ordinateur et mobile)</th>
+                <td>Milo</td>
+                <td class="etat-cours">En cours</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Rédiger les contenus des cinq pages</th>
+                <td>Milo</td>
+                <td class="etat-fait">Terminé</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Créer les schémas SVG et la fiche PDF des règles</th>
+                <td>Milo</td>
+                <td class="etat-fait">Terminé</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Mettre en place le dépôt GitHub et la page en construction</th>
+                <td>Milo</td>
+                <td class="etat-fait">Terminé</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Sélectionner les photos et tourner la vidéo du tir</th>
+                <td>Kenzo, Lino</td>
+                <td class="etat-cours">En cours</td>
+                <td class="a-completer">à compléter</td>
+              </tr>
+              <tr>
+                <th scope="row">Écrire le HTML des cinq pages (livrable 3)</th>
+                <td>Milo, Kenzo, Lino</td>
+                <td class="etat-afaire">À faire</td>
+                <td>Non commencé</td>
+              </tr>
+              <tr>
+                <th scope="row">Écrire la feuille de style CSS, responsive et animation (livrable 4)</th>
+                <td>Milo, Kenzo, Lino</td>
+                <td class="etat-afaire">À faire</td>
+                <td>Non commencé</td>
+              </tr>
+              <tr>
+                <th scope="row">Tests sur ordinateur et téléphone + validation W3C</th>
+                <td>Kenzo, Lino, Milo</td>
+                <td class="etat-afaire">À faire</td>
+                <td>Non commencé</td>
+              </tr>
+              <tr>
+                <th scope="row">Mise en ligne sur l'hébergement de l'IUT (FileZilla)</th>
+                <td>Milo</td>
+                <td class="etat-afaire">À faire</td>
+                <td>Non commencé</td>
+              </tr>
+              <tr>
+                <th scope="row">Envoi du mail de rendu final</th>
+                <td>Lino</td>
+                <td class="etat-afaire">À faire</td>
+                <td>Non commencé</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="pied-page">
+      <p>Projet HTML5 / CSS3 — Groupe 11 (Les Larpers), IUT de Tarbes, 2026-2027.</p>
+      <p><a href="https://github.com/Milo-lusseau/Site-Dev-MMI-Groupe11">github.com/Milo-lusseau/Site-Dev-MMI-Groupe11</a></p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

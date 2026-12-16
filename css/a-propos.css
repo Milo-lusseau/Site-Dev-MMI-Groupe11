@@ -1,0 +1,226 @@
+/* Feuille de styles de la page À propos — simple, fond blanc, police de base */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+a {
+  color: #1a4b8c;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #0e2e5a;
+}
+
+a:focus-visible {
+  outline: 2px solid #1a4b8c;
+  outline-offset: 2px;
+}
+
+code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.92em;
+}
+
+/* Mise en page */
+.conteneur {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 24px 60px;
+}
+
+/* En-tête */
+.entete {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d9d9d9;
+}
+
+.entete h1 {
+  margin: 0 0 10px;
+  font-size: 1.9rem;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.introduction {
+  margin: 0;
+  color: #444444;
+}
+
+.introduction strong {
+  color: #1a1a1a;
+}
+
+/* Sections */
+section {
+  padding-top: 32px;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  line-height: 1.25;
+}
+
+h3 {
+  margin: 24px 0 10px;
+  font-size: 1.05rem;
+  font-weight: bold;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+/* Liste des liens du rendu */
+.liste-liens {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.liste-liens li {
+  margin-bottom: 10px;
+}
+
+.liste-liens a {
+  text-decoration: none;
+}
+
+.lien-nom {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.lien-description {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.92rem;
+  color: #555555;
+}
+
+/* Tableaux */
+.tableau-defilement {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+caption {
+  text-align: left;
+  padding-bottom: 8px;
+  font-size: 0.88rem;
+  color: #555555;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 9px 12px 9px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+thead th {
+  font-weight: bold;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+tbody th {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.etat-fait {
+  color: #1f6b3a;
+  font-weight: bold;
+}
+
+.etat-cours {
+  color: #b5451b;
+  font-weight: bold;
+}
+
+.etat-afaire {
+  color: #666666;
+}
+
+.a-completer {
+  color: #666666;
+  font-style: italic;
+}
+
+.remarque {
+  margin-top: 10px;
+  font-size: 0.88rem;
+  color: #555555;
+}
+
+/* Description du projet */
+.fiche-projet {
+  margin: 0;
+}
+
+.fiche-projet div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 6px 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.fiche-projet dt {
+  font-weight: bold;
+}
+
+.fiche-projet dd {
+  margin: 0;
+  color: #333333;
+}
+
+/* Pied de page */
+.pied-page {
+  margin-top: 44px;
+  padding-top: 16px;
+  border-top: 1px solid #d9d9d9;
+  font-size: 0.86rem;
+  color: #555555;
+}
+
+.pied-page p {
+  margin: 0 0 4px;
+}
+
+/* Adaptation mobile */
+@media (max-width: 680px) {
+  .conteneur {
+    padding: 24px 16px 40px;
+  }
+
+  .entete h1 {
+    font-size: 1.6rem;
+  }
+
+  .fiche-projet div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  table {
+    min-width: 500px;
+  }
+}
